@@ -5,12 +5,13 @@
 **Computer Science Undergrad · Amity University, Noida**
 📍 India
 
-I build things to understand how they work — not to add lines to a CV.
-Exploring ML, Web, Systems and Cloud — one layer at a time.
+I build things to understand how they work — not to add lines to a CV. Exploring AI/ML, Software Engineering Systems and Cloud Infrastructure, one layer at a time.
 
-[![Email](https://img.shields.io/badge/Email-tusharmishra0710@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tusharmishra0710@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tushar%20Mishra-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/tusharr-mishra)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tusharr--mishra-000000?style=flat&logo=vercel&logoColor=white)](https://tusharr-mishra.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-tusharr--mishra-181717?style=flat&logo=github&logoColor=white)](https://github.com/tusharr-mishra)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tushar%20Mishra-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/tusharr-mishra)
+[![LeetCode](https://img.shields.io/badge/LeetCode-tusharr__mishra-FFA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/tusharr_mishra/)
+[![Email](https://img.shields.io/badge/Email-tusharmishra0710@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tusharmishra0710@gmail.com)
 
 </div>
 
@@ -18,28 +19,38 @@ Exploring ML, Web, Systems and Cloud — one layer at a time.
 
 ## What I'm Currently Working On
 
-- Building modern frontend applications and responsive dashboard systems
-- Learning full-stack web development — HTML, CSS, JavaScript, backend fundamentals, and deployment workflows
-- Exploring cloud technologies, scalable system architecture, and production-grade application design
+- Building end-to-end production based fullstack software applications
+- Exploring cloud technologies, scalable system architecture and production-grade application design
 - Strengthening Core CS fundamentals and problem-solving skills
-- Developing aviation-focused technology projects involving analytics, AI-driven interfaces, and operational intelligence systems
+- Exploring and learning the concepts of AI/ML and Cloud along with the practical and technical implementations
 - Understanding how real-world software products are engineered, optimized, and deployed
 
 ---
 
-## Areas I'm Exploring
+## Engineering Focus
 
-### ✈ Machine Learning & AI
-Exploring deep learning architectures including DNNs, CNNs, RNNs, and LSTMs. Built an AI-based flight delay prediction system and worked on aviation safety research involving intelligent operational analysis.
-
-### 🌐 Web Development
-Building modern frontend applications while progressing toward full-stack development. Interested in how scalable backend systems, APIs, and production workflows are architected.
-
-### ☁ Cloud & Systems
-Exploring cloud computing fundamentals, CI/CD workflows, deployment pipelines, and how modern software systems operate at scale.
-
-### 📊 Data & Research
-Experienced in working with structured datasets, analytical workflows, technical documentation, and research-oriented problem solving.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✈ Applied ML &amp; Sequence Modeling</h3>
+      <p>Training and evaluating <strong>DNN, CNN, RNN, and LSTM</strong> models with attention to data leakage, calibration, and inference trade-offs. Built an ML-driven <strong>flight delay prediction</strong> pipeline and supported aviation safety research on operational risk signals.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Full-Stack &amp; Product Systems</h3>
+      <p>Shipping accessible, responsive UIs while building toward end-to-end ownership—API contracts, state management, auth boundaries, and clean failure modes across client and server layers.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁ Distributed Systems &amp; Delivery</h3>
+      <p>Treating deployment as part of the spec: reproducible builds, <strong>CI/CD gates</strong>, edge hosting (Vercel, GitHub Pages), observability basics, and designing for rollback safety under load.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Data Engineering &amp; Technical Writing</h3>
+      <p>Turning messy schemas into trustworthy datasets, running hypothesis-driven ablations, and writing crisp RFC-style docs so teammates can audit assumptions and reproduce results.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -85,14 +96,13 @@ Experienced in working with structured datasets, analytical workflows, technical
 
 | Project | Description | What I Learned | Tech | Link |
 |---------|-------------|----------------|------|------|
+| **Personal Portfolio** | Modern, responsive personal portfolio website designed to showcase projects, skills, and experience with a clean, structured layout and seamless navigation | Engineered responsive UI with CSS (Flexbox & Grid), streamlined content hierarchy, and automated deployment via Vercel | HTML, CSS, Vercel | [Repo](https://github.com/tusharr-mishra/portfolio) / [Live](https://tusharr-mishra.vercel.app/) |
 | **MalIntent: Multi-Layer LLM Firewall** | AI-powered LLM security platform featuring multi-layer prompt injection detection, semantic threat analysis, jailbreak prevention, output validation, secure execution controls, OTP authentication, real-time analytics dashboard, Python SDK and Chrome browser protection for Third Party LLMs | Strengthened understanding of AI security, LLM firewall architecture, transformer-based NLP, PyTorch model integration, FastAPI backend development, React/Vite frontend engineering, PostgreSQL database design, semantic vector search (FAISS), secure authentication, browser extension development, REST APIs, Docker containerization, cloud deployment, and scalable full-stack application development | Python, FastAPI, React, Vite, PyTorch, PostgreSQL, Docker, Google Cloud Run | [Repo](https://github.com/tusharr-mishra/malintent-llm-firewall) / [Live](https://malintent-firewall.vercel.app/) |
 | **AthithiBandhu** | Full-stack hospitality platform for property discovery and listing management, featuring user authentication, property listings, guest reviews, location-based search, interactive maps, and cloud-based image uploads | Strengthened understanding of MVC architecture, RESTful routing, MongoDB schema design, Mongoose relationships, authentication and authorization, server-side rendering, geospatial integration, Cloudinary image storage and full-stack application development | Node.js, Express.js, MongoDB, Mongoose, EJS, Passport.js, Cloudinary, Mapbox, Bootstrap | [Repo](https://github.com/tusharr-mishra/AthithiBandhu) / [Live](https://athithibandhu.onrender.com/) |
 | **ParkSphere** | Full-stack smart parking management and reservation platform featuring parking facility discovery, real-time availability, secure user authentication, role-based dashboards, booking management, and parking space reservations | Strengthened understanding of MERN stack development, RESTful API design, MongoDB schema design, Mongoose relationships, authentication and authorization, role-based access control, state management, responsive UI development, and full-stack application deployment | MongoDB, Express.js, React.js, Node.js, Mongoose | [Repo](https://github.com/tusharr-mishra/ParkSphere) / [Live](https://parksphere.onrender.com/parking) |
 | **Flight Delay Prediction** | Attention-based DNN to predict flight delays using historical aviation data | How attention mechanisms improve temporal prediction over vanilla DNNs | Python, DNN, CNN | [Repo](https://github.com/tusharr-mishra/flight-delay-prediction-dnn) |
 | **Aviation Predictive Maintenance** | Research paper on AI-driven maintenance scheduling for aircraft safety | How to structure a research argument and connect ML theory to real-world safety systems | ML, DL, Gen-AI | [Repo](https://github.com/tusharr-mishra/ai-aviation-predictive-maintenance) |
 | **PM-FSS — AICraft 3.1** | Original AI-based idea presented at AICraft 3.1 competition | How to pitch a technical idea clearly under pressure | AI, Presentation | [Repo](https://github.com/tusharr-mishra/aicraft-pm-fss) |
- | **SkyIntel Aviation Dashboard** | Modern aviation operations intelligence dashboard featuring live flight monitoring, airport weather intelligence, AI-powered delay prediction, aviation analytics, operational insights, responsive dark/light themes, and interactive aviation UI systems | Strengthened understanding of DOM manipulation, dynamic rendering, filtering systems, event-driven architecture, Intersection Observer API, localStorage persistence, responsive frontend design, reusable UI components, animation systems, and modern dashboard development workflows | HTML, CSS, JavaScript, GitHub Pages | [Repo](https://github.com/tusharr-mishra/skyintel-aviation-dashboard) / [Live](https://tusharr-mishra.github.io/skyintel-aviation-dashboard/) |
-| **Personal Portfolio (HTML + CSS)** | Multi-page portfolio website upgraded with CSS to improve layout, spacing, and visual structure across all sections | Improved UI using CSS (Flexbox & Grid), enhanced readability, and structured content presentation | HTML, CSS, GitHub Pages | [Repo](https://github.com/tusharr-mishra/portfolio-html) / [Live](https://tusharr-mishra.github.io/portfolio-html/) 
 
 ---
 
@@ -100,7 +110,6 @@ Experienced in working with structured datasets, analytical workflows, technical
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tusharr-mishra&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" height="170" />
-  
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharr-mishra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
 </div>
 <div align="center">
@@ -112,7 +121,7 @@ Experienced in working with structured datasets, analytical workflows, technical
 ## Activity-Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tusharr-mishra&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tusharr-mishra&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </div>
 
 <p align="center">
